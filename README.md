@@ -16,7 +16,7 @@ Version 4 of the Basket Indexer series (`escuiduniverse/basket-indexer-4`), exte
    ```bash
     python make_tree.py "C:\path\to\folder"
    ```
-Then open the generated index.html in your browser.
+   Then open the generated index.html in your browser.
 
 ### How Version 4 Works
 
