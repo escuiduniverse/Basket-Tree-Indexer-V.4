@@ -28,4 +28,5 @@ Version 4 of the Basket Indexer series (`escuiduniverse/basket-indexer-4`), exte
 
 ### Quick Caveats Before You Use It
 * **Browser security on `file://`:** Opening `index.html` directly from disk lets you navigate to many documents and media files, though browsers may block or download certain script/HTML types depending on local policy.
+  
 * **Same v3 output caveats:** Running it inside a folder that already has an `index.html` overwrites that file, and the `#fff` mask on `ul.tree ul li:last-child::after` still assumes a light background.
